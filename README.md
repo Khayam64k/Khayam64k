@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Khayam 👋
 
-<!--
-**Khayam64k/Khayam64k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a web developer who loves turning ideas into clean, responsive, user-friendly websites and web apps.
 
-Here are some ideas to get you started:
+## 🛠️ What I work with
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express
+- **Database:** MongoDB
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm working on
+- Building projects with the MERN stack
+- Sharpening my JavaScript and React skills
+
+## 📫 Connect with me
+- GitHub: [khayam.webdev@gmail.com]
+- Email: [khayam.webdev@gmail.com]
+
+⭐ Check out my pinned repositories below!
